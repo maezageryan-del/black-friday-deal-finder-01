@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Black Friday Deal Finder 2026</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="logo">Bargain Beacon</div>
+    <h1>Black Friday Deal Finder 2026</h1>
+    <p class="sub">Twenty real deals, checked on 27 November 2026 at Amazon, Best Buy and Walmart. Every price was read at the store or in a deals source that names the store — and every card says whether it is really a deal. Use the search and filters below; the address bar keeps your filter so a link reopens the same view.</p>
+    <div class="stats">
+      <span><strong>20</strong> verified deals</span>
+      <span><strong>3</strong> stores</span>
+      <span><strong>3</strong> new lows</span>
+      <span><strong>63%</strong> biggest cut</span>
+      <span>Checked <strong>27 Nov 2026</strong></span>
+    </div>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="wrap">
+    <input type="search" id="search" placeholder="Search deals — try &quot;headphones&quot; or &quot;TV&quot;" aria-label="Search deals">
+    <label for="category">Category</label>
+    <select id="category">
+      <option value="">All categories</option>
+      <option>Audio</option>
+      <option>Computing</option>
+      <option>TV</option>
+      <option>Home</option>
+      <option>Smart Home</option>
+      <option>Toys &amp; Games</option>
+      <option>Wearables</option>
+    </select>
+    <label for="store">Store</label>
+    <select id="store">
+      <option value="">All stores</option>
+      <option>Amazon</option>
+      <option>Best Buy</option>
+      <option>Walmart</option>
+    </select>
+    <label for="min-discount">Min. discount</label>
+    <select id="min-discount">
+      <option value="">Any</option>
+      <option value="20">20% or more</option>
+      <option value="40">40% or more</option>
+      <option value="50">50% or more</option>
+    </select>
+    <label for="verdict">Verdict</label>
+    <select id="verdict">
+      <option value="">Any verdict</option>
+      <option>NEW LOW</option>
+      <option>STRONG</option>
+      <option>SOLID</option>
+      <option>ROUTINE</option>
+    </select>
+    <label for="sort">Sort</label>
+    <select id="sort">
+      <option value="best">Best deals first</option>
+      <option value="saving">Biggest saving ($)</option>
+      <option value="price-low">Price: low to high</option>
+      <option value="price-high">Price: high to low</option>
+    </select>
+  </div>
+  <div class="wrap"><p id="result-count">Loading deals…</p></div>
+</div>
+
+<main class="wrap">
+  <div id="deal-grid"></div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>How we checked</h2>
+    <p>Each deal's sale price and usual price were read on 27 November 2026 from the store's own product page or from a named deals roundup that cites the store. The discount on every card is computed from those two prices. A deal is only listed when its store link was captured verbatim — deals whose product page could not be verified were left out, even when the price looked good.</p>
+    <p>Verdicts: <strong>NEW LOW</strong> means the source calls it an all-time or 90-day low. <strong>STRONG</strong> is 40% or more off a real usual price. <strong>SOLID</strong> is 20–39% off. <strong>ROUTINE</strong> is a small cut, shown honestly rather than dressed up as a bargain. Prices can change or sell out; the store page is the final word.</p>
+    <p>Built for the make.fun bounty <a href="https://make.fun/bounty/black-friday-deal-finder-01">black-friday-deal-finder-01</a>. All prices in US dollars.</p>
+  </div>
+</footer>
+
+<script type="module" src="./finder.js"></script>
+</body>
+</html>

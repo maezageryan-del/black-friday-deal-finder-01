@@ -1,0 +1,87 @@
+/* Bargain Beacon — Black Friday Deal Finder. One stylesheet, system fonts
+   only, no network loads. Dark navy header, amber accent, white cards. */
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #f2f4f7;
+  color: #17202b;
+  line-height: 1.45;
+}
+header.hero {
+  background: #101c33;
+  color: #fff;
+  padding: 28px 20px 22px;
+}
+header.hero .wrap, main.wrap, footer.wrap { max-width: 1180px; margin: 0 auto; }
+.logo { font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: #ffc53d; font-weight: 700; }
+h1 { margin: 6px 0 4px; font-size: 34px; line-height: 1.1; }
+header.hero p.sub { margin: 0; color: #c6d2e4; font-size: 16px; max-width: 720px; }
+.stats { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+.stats span {
+  background: #1c2c4d; border: 1px solid #31456e; border-radius: 999px;
+  padding: 5px 12px; font-size: 13px; color: #e8eef7;
+}
+.stats strong { color: #ffc53d; }
+
+.controls {
+  background: #fff; border-bottom: 1px solid #dbe1ea;
+  padding: 14px 20px; position: sticky; top: 0; z-index: 5;
+}
+.controls .wrap { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.controls label { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #5a6b82; }
+.controls input[type="search"], .controls select {
+  font: inherit; font-size: 15px; padding: 9px 11px;
+  border: 1px solid #b9c4d2; border-radius: 8px; background: #fff; color: #17202b;
+}
+.controls input[type="search"] { flex: 1 1 220px; min-width: 180px; }
+.controls select { flex: 0 1 auto; }
+#result-count { font-size: 14px; color: #42536a; margin: 12px 0 0; }
+
+main.wrap { padding: 18px 20px 8px; }
+#deal-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 14px;
+}
+.card {
+  background: #fff; border: 1px solid #dbe1ea; border-radius: 12px;
+  padding: 16px; display: flex; flex-direction: column;
+}
+.card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.store { font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: 0.05em; color: #1c2c4d; }
+.verdict { font-size: 12px; font-weight: 800; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
+.badge-new-low { background: #0b6e3f; color: #fff; }
+.badge-strong { background: #ffc53d; color: #3a2b00; }
+.badge-solid { background: #dbeafe; color: #173a6b; }
+.badge-routine { background: #e8e8e8; color: #555; }
+.badge-check-first { background: #fde8d7; color: #7a3c00; }
+.card h3 { margin: 10px 0 2px; font-size: 18px; line-height: 1.25; }
+.cat { margin: 0 0 10px; font-size: 13px; color: #5a6b82; }
+.price { margin: 0; }
+.sale { font-size: 26px; font-weight: 800; color: #0b6e3f; }
+.usual { text-decoration: line-through; color: #7a8798; font-size: 16px; }
+.pct { background: #fde8e8; color: #9b1c1c; font-weight: 800; font-size: 14px; padding: 2px 7px; border-radius: 6px; }
+.save { margin: 4px 0 8px; font-weight: 700; color: #0b6e3f; }
+.reason { margin: 0 0 10px; font-size: 14px; }
+.source { margin: 0 0 12px; font-size: 12.5px; color: #5a6b82; }
+.go {
+  margin-top: auto; display: inline-block; text-align: center;
+  background: #101c33; color: #fff; font-weight: 700; text-decoration: none;
+  padding: 10px 14px; border-radius: 8px;
+}
+.go:hover, .go:focus { background: #24365e; }
+.empty { grid-column: 1 / -1; background: #fff; border: 1px dashed #b9c4d2; border-radius: 12px; padding: 28px; text-align: center; }
+
+footer { background: #101c33; color: #c6d2e4; margin-top: 26px; padding: 22px 20px 30px; font-size: 14px; }
+footer h2 { color: #fff; font-size: 17px; margin: 0 0 8px; }
+footer p { margin: 6px 0; max-width: 860px; }
+footer a { color: #ffc53d; }
+
+@media (max-width: 640px) {
+  h1 { font-size: 26px; }
+  .controls { position: static; }
+  .controls input[type="search"] { flex-basis: 100%; }
+  #deal-grid { grid-template-columns: 1fr; }
+  .sale { font-size: 24px; }
+}
